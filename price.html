@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Price — AURA</title>
+  <meta name="description" content="Straightforward pricing for every AURA product and care plan. No hidden fees, no surprises." />
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="AURA home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand-name">AURA</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="nav-toggle-label">Menu</span>
+        <span class="nav-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="products.html">Products</a>
+        <a class="nav-link is-active" href="price.html" aria-current="page">Price</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="bag-link" href="products.html" aria-label="Shopping bag, 0 items">
+          <span>Bag</span>
+          <span class="bag-count" data-cart-count>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="section page-hero">
+      <div class="container">
+        <p class="eyebrow reveal"><span class="eyebrow-dot"></span> Pricing / No surprises</p>
+        <h1 class="page-title reveal">One number.<br /><em>No asterisk.</em></h1>
+        <p class="page-lede reveal">Every AURA product has one honest price. Add a care plan if you want extra cover — or skip it entirely. The choice is yours.</p>
+      </div>
+    </section>
+
+    <!-- CARE PLANS -->
+    <section class="section section-pad plan-section">
+      <div class="container">
+        <div class="plan-head reveal">
+          <div>
+            <h2 class="section-title">AURA Care plans</h2>
+            <p class="plan-intro">Optional cover that extends your warranty and includes free repairs. Cancel any time.</p>
+          </div>
+          <div class="billing-toggle" role="group" aria-label="Billing period">
+            <button class="billing-btn is-active" type="button" data-billing="monthly">Monthly</button>
+            <button class="billing-btn" type="button" data-billing="annual">Annual <span class="save-badge">Save 20%</span></button>
+          </div>
+        </div>
+
+        <div class="plan-grid">
+          <article class="plan-card reveal">
+            <span class="plan-name">Essential</span>
+            <p class="plan-desc">For the careful owner.</p>
+            <div class="plan-price">
+              <span class="currency">$</span><strong data-price-monthly="0" data-price-annual="0">0</strong><span class="period">/ forever</span>
+            </div>
+            <p class="plan-note">Included with every product</p>
+            <a class="btn btn-outline" href="products.html">No plan needed</a>
+            <ul class="plan-features">
+              <li><span aria-hidden="true">✓</span> Five-year warranty</li>
+              <li><span aria-hidden="true">✓</span> Free repair guides</li>
+              <li><span aria-hidden="true">✓</span> Parts at cost</li>
+              <li class="is-muted"><span aria-hidden="true">—</span> Accidental damage</li>
+              <li class="is-muted"><span aria-hidden="true">—</span> Next-day replacement</li>
+            </ul>
+          </article>
+
+          <article class="plan-card plan-featured reveal">
+            <span class="plan-ribbon">Most chosen</span>
+            <span class="plan-name">Plus</span>
+            <p class="plan-desc">For the everyday rush.</p>
+            <div class="plan-price">
+              <span class="currency">$</span><strong data-price-monthly="5" data-price-annual="4">5</strong><span class="period" data-period>/ month</span>
+            </div>
+            <p class="plan-note" data-note>Billed monthly · cancel any time</p>
+            <a class="btn btn-primary" href="products.html">Choose Plus <span class="btn-arrow" aria-hidden="true">↗</span></a>
+            <ul class="plan-features">
+              <li><span aria-hidden="true">✓</span> Everything in Essential</li>
+              <li><span aria-hidden="true">✓</span> Accidental damage cover</li>
+              <li><span aria-hidden="true">✓</span> Free shipping on repairs</li>
+              <li class="is-muted"><span aria-hidden="true">—</span> Next-day replacement</li>
+              <li class="is-muted"><span aria-hidden="true">—</span> Annual tune-up</li>
+            </ul>
+          </article>
+
+          <article class="plan-card reveal">
+            <span class="plan-name">Pro</span>
+            <p class="plan-desc">For the devoted listener.</p>
+            <div class="plan-price">
+              <span class="currency">$</span><strong data-price-monthly="9" data-price-annual="7">9</strong><span class="period" data-period>/ month</span>
+            </div>
+            <p class="plan-note" data-note>Billed monthly · cancel any time</p>
+            <a class="btn btn-outline" href="products.html">Choose Pro</a>
+            <ul class="plan-features">
+              <li><span aria-hidden="true">✓</span> Everything in Plus</li>
+              <li><span aria-hidden="true">✓</span> Next-day replacement</li>
+              <li><span aria-hidden="true">✓</span> Annual professional tune-up</li>
+              <li><span aria-hidden="true">✓</span> Priority human support</li>
+              <li><span aria-hidden="true">✓</span> 10% off future products</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICE LIST -->
+    <section class="section section-pad band-dark">
+      <div class="container">
+        <div class="section-head section-head-light reveal">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> The full list</p>
+            <h2 class="band-title">Every product, one price.</h2>
+          </div>
+          <p class="table-note">Prices in USD. Shipping calculated at checkout.</p>
+        </div>
+
+        <div class="table-wrap reveal">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Product</th>
+                <th scope="col">Category</th>
+                <th scope="col">Key spec</th>
+                <th scope="col">Price</th>
+                <th scope="col"><span class="sr-only">Action</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="mono">01</td>
+                <td><strong>AURA Buds</strong></td>
+                <td>Headphones</td>
+                <td>In-ear · 30h</td>
+                <td class="price-cell">$149</td>
+                <td><button class="table-add" type="button" data-product="AURA Buds" data-price="149" aria-label="Add AURA Buds to bag">Add +</button></td>
+              </tr>
+              <tr>
+                <td class="mono">02</td>
+                <td><strong>AURA Beat</strong></td>
+                <td>Speakers</td>
+                <td>Portable · IP67</td>
+                <td class="price-cell">$199</td>
+                <td><button class="table-add" type="button" data-product="AURA Beat" data-price="199" aria-label="Add AURA Beat to bag">Add +</button></td>
+              </tr>
+              <tr>
+                <td class="mono">03</td>
+                <td><strong>AURA One</strong></td>
+                <td>Headphones</td>
+                <td>Over-ear · 38h</td>
+                <td class="price-cell">$349</td>
+                <td><button class="table-add" type="button" data-product="AURA One" data-price="349" aria-label="Add AURA One to bag">Add +</button></td>
+              </tr>
+              <tr>
+                <td class="mono">04</td>
+                <td><strong>AURA Bar</strong></td>
+                <td>Speakers</td>
+                <td>Soundbar · Atmos</td>
+                <td class="price-cell">$429</td>
+                <td><button class="table-add" type="button" data-product="AURA Bar" data-price="429" aria-label="Add AURA Bar to bag">Add +</button></td>
+              </tr>
+              <tr>
+                <td class="mono">05</td>
+                <td><strong>AURA Deck</strong></td>
+                <td>Home audio</td>
+                <td>Turntable · belt-drive</td>
+                <td class="price-cell">$499</td>
+                <td><button class="table-add" type="button" data-product="AURA Deck" data-price="499" aria-label="Add AURA Deck to bag">Add +</button></td>
+              </tr>
+              <tr>
+                <td class="mono">06</td>
+                <td><strong>AURA Studio</strong></td>
+                <td>Home audio</td>
+                <td>Monitors · 5" pair</td>
+                <td class="price-cell">$599</td>
+                <td><button class="table-add" type="button" data-product="AURA Studio" data-price="599" aria-label="Add AURA Studio to bag">Add +</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-pad">
+      <div class="container faq-layout">
+        <div class="faq-aside reveal">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Good to know</p>
+          <h2 class="section-title">Questions,<br />answered.</h2>
+          <p>Still stuck? A human actually reads our email.</p>
+          <a class="text-link" href="mailto:hello@aura.audio">hello@aura.audio <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>Do I need a care plan?<span aria-hidden="true">+</span></summary>
+            <p>No. Every product already includes a five-year warranty and free repair guides. Care plans simply add extra cover for accidents and faster replacements.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I cancel a plan anytime?<span aria-hidden="true">+</span></summary>
+            <p>Yes. Monthly plans can be cancelled from your account in one click, and annual plans are refunded pro-rata for any unused months.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What does shipping cost?<span aria-hidden="true">+</span></summary>
+            <p>Standard shipping is $9 within the US and free on orders over $300. We ship to 42 countries; exact rates appear at checkout.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do prices include tax?<span aria-hidden="true">+</span></summary>
+            <p>Prices are shown in USD and exclude local sales tax or VAT, which is calculated at checkout based on your address.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="AURA home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="brand-name">AURA</span>
+        </a>
+        <p>Considered electronics for everyday listening.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="price.html">Price</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="price.html">Warranty plans</a>
+        <a href="products.html">Repair guides</a>
+        <a href="about.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Studio</h4>
+        <p>Berlin · Copenhagen</p>
+        <p>hello@aura.audio</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 AURA Audio. A coding challenge project.</span>
+      <span>Made with care, not haste.</span>
+    </div>
+  </footer>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — AURA</title>
+  <meta name="description" content="Explore the AURA collection: headphones, speakers, and home audio built to last." />
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="AURA home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand-name">AURA</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="nav-toggle-label">Menu</span>
+        <span class="nav-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link is-active" href="products.html" aria-current="page">Products</a>
+        <a class="nav-link" href="price.html">Price</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="bag-link" href="products.html" aria-label="Shopping bag, 0 items">
+          <span>Bag</span>
+          <span class="bag-count" data-cart-count>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="section page-hero">
+      <div class="container">
+        <p class="eyebrow reveal"><span class="eyebrow-dot"></span> Catalog / 2026 edition</p>
+        <h1 class="page-title reveal">The whole<br /><em>collection.</em></h1>
+        <p class="page-lede reveal">Six pieces, each made to be repaired and kept. Filter by what you need, or take your time.</p>
+      </div>
+    </section>
+
+    <!-- PRODUCT LISTING -->
+    <section class="section section-pad product-section">
+      <div class="container">
+        <div class="filter-bar reveal">
+          <div class="filter-buttons" role="group" aria-label="Filter products by category">
+            <button class="filter-btn is-active" type="button" data-filter="all">All <span>06</span></button>
+            <button class="filter-btn" type="button" data-filter="headphones">Headphones <span>02</span></button>
+            <button class="filter-btn" type="button" data-filter="speakers">Speakers <span>02</span></button>
+            <button class="filter-btn" type="button" data-filter="home">Home audio <span>02</span></button>
+          </div>
+          <p class="filter-count" data-filter-count>Showing 6 products</p>
+        </div>
+
+        <div class="product-grid" data-product-grid>
+          <!-- 1 -->
+          <article class="product-card" data-category="headphones">
+            <div class="product-art">
+              <span class="product-tag">Bestseller</span>
+              <img class="product-image" src="img/aura-one.png" alt="AURA One over-ear headphones" loading="lazy" />
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Headphones · 01</span>
+              <h3>AURA One</h3>
+              <p>Wireless over-ear · 40mm beryllium · 38h</p>
+              <div class="product-bottom">
+                <strong>$349</strong>
+                <button class="add-btn" type="button" data-product="AURA One" data-price="349" aria-label="Add AURA One to bag">Add to bag <span aria-hidden="true">+</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="product-card" data-category="headphones">
+            <div class="product-art">
+              <img class="product-image" src="img/aura-buds.png" alt="AURA Buds wireless earbuds" loading="lazy" />
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Headphones · 02</span>
+              <h3>AURA Buds</h3>
+              <p>In-ear · adaptive ANC · 30h with case</p>
+              <div class="product-bottom">
+                <strong>$149</strong>
+                <button class="add-btn" type="button" data-product="AURA Buds" data-price="149" aria-label="Add AURA Buds to bag">Add to bag <span aria-hidden="true">+</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="product-card" data-category="speakers">
+            <div class="product-art">
+              <img class="product-image" src="img/aura-beat.png" alt="AURA Beat portable speaker" loading="lazy" />
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Speakers · 03</span>
+              <h3>AURA Beat</h3>
+              <p>Portable · 360° sound · IP67</p>
+              <div class="product-bottom">
+                <strong>$199</strong>
+                <button class="add-btn" type="button" data-product="AURA Beat" data-price="199" aria-label="Add AURA Beat to bag">Add to bag <span aria-hidden="true">+</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="product-card" data-category="speakers">
+            <div class="product-art">
+              <img class="product-image" src="img/aura-bar.png" alt="AURA Bar soundbar" loading="lazy" />
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Speakers · 04</span>
+              <h3>AURA Bar</h3>
+              <p>Soundbar · Dolby Atmos · HDMI eARC</p>
+              <div class="product-bottom">
+                <strong>$429</strong>
+                <button class="add-btn" type="button" data-product="AURA Bar" data-price="429" aria-label="Add AURA Bar to bag">Add to bag <span aria-hidden="true">+</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="product-card" data-category="home">
+            <div class="product-art">
+              <span class="product-tag">New</span>
+              <img class="product-image" src="img/aura-deck.png" alt="AURA Deck turntable" loading="lazy" />
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Home audio · 05</span>
+              <h3>AURA Deck</h3>
+              <p>Belt-drive turntable · carbon arm</p>
+              <div class="product-bottom">
+                <strong>$499</strong>
+                <button class="add-btn" type="button" data-product="AURA Deck" data-price="499" aria-label="Add AURA Deck to bag">Add to bag <span aria-hidden="true">+</span></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="product-card" data-category="home">
+            <div class="product-art">
+              <img class="product-image" src="img/aura-studio.png" alt="AURA Studio monitor speakers" loading="lazy" />
+            </div>
+            <div class="product-info">
+              <span class="product-cat">Home audio · 06</span>
+              <h3>AURA Studio</h3>
+              <p>Active monitor pair · 5" woofer · balanced</p>
+              <div class="product-bottom">
+                <strong>$599</strong>
+                <button class="add-btn" type="button" data-product="AURA Studio" data-price="599" aria-label="Add AURA Studio to bag">Add to bag <span aria-hidden="true">+</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-state" data-empty-state hidden>No products in this category yet.</p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section-pad cta-section">
+      <div class="container cta-inner reveal">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Not sure which one?</p>
+          <h2 class="section-title">Start with the sound.</h2>
+          <p class="cta-copy">All our headphones and speakers are covered by the same five-year warranty. Compare plans on the price page.</p>
+        </div>
+        <a class="btn btn-primary" href="price.html">See pricing <span class="btn-arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="AURA home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="brand-name">AURA</span>
+        </a>
+        <p>Considered electronics for everyday listening.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="price.html">Price</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="price.html">Warranty plans</a>
+        <a href="products.html">Repair guides</a>
+        <a href="about.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Studio</h4>
+        <p>Berlin · Copenhagen</p>
+        <p>hello@aura.audio</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 AURA Audio. A coding challenge project.</span>
+      <span>Made with care, not haste.</span>
+    </div>
+  </footer>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
