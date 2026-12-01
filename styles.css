@@ -1,25 +1,20 @@
-/* ============================================================
-   AURA — Electronics, considered.
-   Design system: warm paper + graphite + electric cobalt signal
-   ============================================================ */
-
 :root {
-  --paper:       #f0efe9;
-  --paper-2:     #e8e6df;
-  --paper-3:     #dedbd2;
-  --ink:         #15171b;
-  --ink-soft:    #4c515a;
-  --ink-muted:   #7c818a;
-  --line:        rgba(21, 23, 27, 0.14);
+  --paper: #f0efe9;
+  --paper-2: #e8e6df;
+  --paper-3: #dedbd2;
+  --ink: #15171b;
+  --ink-soft: #4c515a;
+  --ink-muted: #7c818a;
+  --line: rgba(21, 23, 27, 0.14);
   --line-strong: rgba(21, 23, 27, 0.28);
-  --signal:      #2b44ff;
+  --signal: #2b44ff;
   --signal-deep: #1c31c9;
-  --steel:       #a6abb3;
-  --white:       #ffffff;
+  --steel: #a6abb3;
+  --white: #ffffff;
 
   --font-display: "Space Grotesk", "Segoe UI", sans-serif;
-  --font-body:    "Inter", "Segoe UI", sans-serif;
-  --font-mono:    "IBM Plex Mono", "Consolas", monospace;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", "Consolas", monospace;
 
   --container: 1240px;
   --gutter: clamp(1.25rem, 4vw, 3rem);
@@ -28,9 +23,16 @@
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* ---------- Reset ---------- */
-*, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   background: var(--paper);
@@ -41,12 +43,44 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
-img, svg { display: block; max-width: 100%; }
-h1, h2, h3, h4, p { margin: 0; }
-a { color: inherit; text-decoration: none; }
-button { font: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
-ul { margin: 0; padding: 0; list-style: none; }
-::selection { background: var(--signal); color: var(--white); }
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  background: none;
+  color: inherit;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+::selection {
+  background: var(--signal);
+  color: var(--white);
+}
 
 :focus-visible {
   outline: 2px solid var(--signal);
@@ -55,12 +89,17 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 .sr-only {
-  position: absolute; width: 1px; height: 1px;
-  padding: 0; margin: -1px; overflow: hidden;
-  clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
-/* ---------- Layout ---------- */
 .container {
   width: 100%;
   max-width: var(--container);
@@ -70,7 +109,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .section { position: relative; }
 .section-pad { padding-block: clamp(5rem, 10vw, 9rem); }
 
-/* subtle technical grid texture */
 .section-pad::before {
   content: "";
   position: absolute;
@@ -86,7 +124,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .section-pad > .container { position: relative; z-index: 1; }
 
-/* ---------- Typography ---------- */
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -144,7 +181,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .text-link span { display: inline-block; transition: transform 0.25s var(--ease); }
 .text-link:hover span { transform: translate(3px, -3px); }
 
-/* crosshair marks */
 .crosshair {
   position: absolute;
   font-family: var(--font-mono);
@@ -158,7 +194,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .ch-bl { bottom: 10px; left: 12px; }
 .ch-br { bottom: 10px; right: 12px; }
 
-/* ---------- Buttons ---------- */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -184,7 +219,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .btn-arrow { font-size: 1.1rem; line-height: 1; transition: transform 0.25s var(--ease); }
 .btn:hover .btn-arrow { transform: translate(3px, -3px); }
 
-/* ---------- Header ---------- */
 .site-header {
   position: sticky;
   top: 0;
@@ -280,7 +314,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .nav-toggle-icon { display: grid; gap: 5px; width: 22px; }
 .nav-toggle-icon i { display: block; height: 2px; background: var(--ink); transition: transform 0.3s var(--ease); }
 
-/* ---------- Hero ---------- */
 .hero { padding-block: clamp(3.5rem, 8vw, 7rem) clamp(4rem, 8vw, 7rem); }
 .hero-grid {
   display: grid;
@@ -321,7 +354,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .hero-meta span { font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-muted); margin-top: 0.2rem; }
 
-/* hero visual — technical driver diagram */
 .hero-visual { display: flex; justify-content: center; }
 .rv-frame {
   position: relative;
@@ -414,7 +446,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 @keyframes spin { to { transform: rotate(360deg); } }
 @keyframes meter { from { transform: scaleY(0.35); } to { transform: scaleY(1); } }
 
-/* ---------- Ticker ---------- */
 .ticker {
   overflow: hidden;
   background: var(--ink);
@@ -439,7 +470,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .ticker-track b { color: var(--signal); font-size: 0.8rem; }
 @keyframes ticker { to { transform: translateX(-50%); } }
 
-/* ---------- Products ---------- */
 .product-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -530,7 +560,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .add-btn:hover { background: var(--signal); border-color: var(--signal); color: var(--white); }
 .add-btn span { font-size: 1rem; line-height: 1; }
 
-/* ---------- Dark band & values ---------- */
 .band-dark { background: var(--ink); color: var(--paper); }
 .band-dark.section-pad::before { opacity: 0.12; filter: invert(1); }
 .band-dark .eyebrow { color: rgba(255, 255, 255, 0.55); }
@@ -556,7 +585,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .value-item p { font-size: 0.92rem; color: rgba(240, 239, 233, 0.65); margin-top: 0.6rem; max-width: 24rem; }
 
-/* ---------- CTA ---------- */
 .cta-section { border-top: 1px solid var(--line); }
 .cta-inner {
   display: flex;
@@ -567,7 +595,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .cta-inner .eyebrow { margin-bottom: 1rem; }
 .cta-copy { margin-top: 1rem; color: var(--ink-soft); max-width: 36rem; }
 
-/* ---------- Page hero (subpages) ---------- */
 .page-hero { padding-block: clamp(4rem, 9vw, 7.5rem) clamp(2rem, 4vw, 3rem); }
 .page-title {
   font-family: var(--font-display);
@@ -579,7 +606,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .page-title em { font-style: normal; color: var(--signal); }
 .page-lede { max-width: 36rem; margin-top: 1.6rem; font-size: clamp(1rem, 1.4vw, 1.12rem); color: var(--ink-soft); }
 
-/* ---------- About page ---------- */
 .story-grid {
   display: grid;
   grid-template-columns: 0.85fr 1.15fr;
@@ -634,7 +660,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .principle { border-top: 1px solid var(--line-strong); padding-top: 1.2rem; }
 .principle p { font-size: 0.9rem; color: var(--ink-soft); margin-top: 0.6rem; }
 
-/* ---------- Products page filters ---------- */
 .product-section { padding-top: clamp(2rem, 4vw, 3rem); }
 .filter-bar {
   display: flex;
@@ -666,7 +691,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 @keyframes cardIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 .empty-state { padding: 3rem; text-align: center; color: var(--ink-muted); font-family: var(--font-mono); }
 
-/* ---------- Pricing ---------- */
 .plan-section { padding-top: clamp(2rem, 4vw, 3rem); }
 .plan-head {
   display: flex;
@@ -751,7 +775,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .plan-features li span { font-family: var(--font-mono); color: var(--signal); font-size: 0.85rem; }
 .plan-features li.is-muted { opacity: 0.45; }
 
-/* price table */
 .table-note { font-family: var(--font-mono); font-size: 0.72rem; color: rgba(240,239,233,0.55); }
 .table-wrap { overflow-x: auto; border-top: 1px solid rgba(255,255,255,0.22); }
 .price-table { width: 100%; border-collapse: collapse; min-width: 620px; }
@@ -788,7 +811,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .table-add:hover { background: var(--signal); color: var(--white); }
 
-/* FAQ */
 .faq-layout { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(2.5rem, 6vw, 6rem); }
 .faq-aside .section-title { margin: 1rem 0 1.2rem; }
 .faq-aside p { color: var(--ink-soft); max-width: 24rem; }
@@ -813,7 +835,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .faq-item[open] summary span { transform: rotate(45deg); }
 .faq-item p { padding-bottom: 1.3rem; color: var(--ink-soft); font-size: 0.9rem; max-width: 36rem; }
 
-/* ---------- Footer ---------- */
 .site-footer { background: var(--paper-2); border-top: 1px solid var(--line); padding-top: clamp(3rem, 6vw, 5rem); }
 .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 2rem; }
 .footer-brand p { color: var(--ink-soft); font-size: 0.85rem; margin-top: 1rem; max-width: 18rem; }
@@ -835,7 +856,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   color: var(--ink-muted);
 }
 
-/* ---------- Toast ---------- */
 .toast {
   position: fixed;
   right: clamp(1rem, 3vw, 2rem);
@@ -856,11 +876,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 .toast.is-visible { opacity: 1; transform: none; }
 .toast::before { content: "✓ "; color: var(--signal); }
 
-/* ---------- Reveal animation (only when JS is active) ---------- */
 .js .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
 .js .reveal.is-visible { opacity: 1; transform: none; }
 
-/* ---------- Responsive ---------- */
 @media (max-width: 1024px) {
   .hero-grid { grid-template-columns: 1fr; }
   .rv-frame { max-width: 440px; }
@@ -903,7 +921,6 @@ ul { margin: 0; padding: 0; list-style: none; }
   .footer-bottom { flex-direction: column; }
 }
 
-/* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {
